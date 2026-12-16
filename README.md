@@ -32,6 +32,10 @@ A signed-out status is fine. Start a new agent session if needed. Attach a photo
 
 Your agent reads [Hypit](https://github.com/hypit-ai/hypit) for direction and analyzes footage locally. Only [Cuty CLI](https://www.cuty.ai/cli) generates media. Sign in via the browser when ready. The agent quotes credits before generation and waits for approval. Planning consumes no Cuty credits. Your agent provider may charge separately. Submit only assets you have permission to use. Review product claims and generated results before publishing.
 
+## Default models
+
+Use Seedream 5.5 at 1K when a new image is needed and HappyWan at 720p with native audio for video. A new shoot defaults to 9:16 with English dialogue and lasts 15 seconds (12 for a taste test). A remix follows the supplied clip’s pacing, aspect and language. You can override these preferences. Your agent checks availability and quotes the plan before generating.
+
 ## Maintain
 
-Edit src/formats.json and src/workflow.md, then run `node build.mjs` and commit the generated skills too. Each folder is standalone. Check discovery with `npx -y skills add . --list`. To update a previously installed skill, back up local customizations and repeat the install command.
+Edit src/formats.json, src/model-policy.md and src/workflow.md, then run `node build.mjs` and commit the generated skills too. Each folder is standalone. Check discovery with `npx -y skills add . --list`. To update a previously installed skill, back up local customizations and repeat the install command.
