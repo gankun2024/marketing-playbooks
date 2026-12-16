@@ -15,10 +15,10 @@ Six independent UGC video skills for Codex and Claude Code. Start with a product
 
 ## Install
 
-Use Node.js 24 with npm, Git and FFmpeg including ffprobe. Run these commands for Codex. For Claude Code replace `codex` with `claude-code`. Choose a name above or use `--skill '*'` for all six. Skip dependencies already installed.
+Use Node.js 24 with npm, Git and FFmpeg including ffprobe. Run these commands for Codex. For Claude Code replace `codex` with `claude-code`. The first command installs the full collection. To install just one skill, replace `'*'` with its name from the table. Skip dependencies already installed.
 
 ```sh
-npx -y skills add gankun2024/marketing-playbooks -g -a codex --skill ugc-product-review -y
+npx -y skills add gankun2024/marketing-playbooks -g -a codex --skill '*' -y
 npx -y skills add hypit-ai/hypit -g -a codex --skill hypit -y
 npm install -g @hypit/hypit @cuty-ai/cli
 hypit version
