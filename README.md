@@ -2,7 +2,7 @@
 
 Six independent UGC video skills for Codex and Claude Code. Start with a product photo. Add a creator photo to control casting or a reference video to guide timing, camera work and gestures.
 
-[Open the free installation guide](https://marketing-playbooks.com/skills/)
+[Open the free installation guide](https://marketing-playbooks.com/guide/)
 
 | Skill | What it makes |
 | --- | --- |
