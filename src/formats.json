@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "how-to-tutorial",
+    "title": "How-to tutorial",
+    "description": "Teach one technique by showing a common mistake and correcting it on camera.",
+    "duration": "15",
+    "beats": [
+      "0–2s Freeze just before the wrong move. “Still starting here?”",
+      "2–5s Show the specific mistake, then reset to the same angle.",
+      "5–11s Demonstrate the correct sequence in close-up. Time each verb to a hand movement.",
+      "11–15s Repeat the key step slowly and show the visible finish."
+    ],
+    "check": "Check the sequence against product instructions. Never stage an unsafe misuse. Keep the amount and application area continuous.",
+    "example": "Show where to apply this serum, then demonstrate the correct motion."
+  },
+  {
+    "slug": "product-review",
+    "title": "Product review",
+    "description": "Give a hands-on verdict backed by two visible details.",
+    "duration": "15",
+    "beats": [
+      "0–3s Bring the product into a phone selfie. “The part I’d look at first?”",
+      "3–7s Rotate into a close-up. Demonstrate one moving part.",
+      "7–11s Switch to a second grip or detail and use it in context.",
+      "11–15s Return to eye contact and give a specific verdict about who it suits."
+    ],
+    "check": "Check hinge, hand and grip continuity. Use only observable details or verified facts. Avoid invented ownership history.",
+    "example": "Show the lid and handle of this tumbler, take a sip, then say who it suits."
+  },
+  {
+    "slug": "problem-solution",
+    "title": "Problem & solution",
+    "description": "Open on an everyday frustration and demonstrate the fix in the same scene.",
+    "duration": "15",
+    "beats": [
+      "0–3s Start mid-problem with the obstacle clearly visible.",
+      "3–6s Pause on the failed attempt. Reveal the product in the other hand.",
+      "6–12s Show the mechanism overcoming the obstacle in a continuous shot.",
+      "12–15s Repeat the opening framing with the obstacle resolved."
+    ],
+    "check": "Keep the obstacle visible until the fix. A sandy hand stays sandy while the clean hand holds the stick. Show convenience without implying clinical protection.",
+    "example": "Show why a sunscreen stick is handy when your hands are sandy."
+  },
+  {
+    "slug": "unboxing-try-on",
+    "title": "Unboxing & try-on",
+    "description": "Reveal a garment from its package and put its fit to a movement test.",
+    "duration": "15",
+    "beats": [
+      "0–3s Open the parcel on camera. Let the fabric sound lead.",
+      "3–6s Unfold the garment and show a distinctive seam.",
+      "6–9s Cover the lens with the fabric and match cut to the worn look.",
+      "9–15s Step back for a squat or reach, return to standing and give a fit note."
+    ],
+    "check": "Match seam, color and garment count through the cut. Hold a full-body frame through one complete motion.",
+    "example": "Unbox this gym set and show how the waistband moves during a squat."
+  },
+  {
+    "slug": "fashion-try-on",
+    "title": "Fashion try-on",
+    "description": "Model an outfit through fabric details, silhouette and natural movement.",
+    "duration": "15",
+    "beats": [
+      "0–2s Start already dressed. Let a textured detail fill the frame.",
+      "2–6s Step back into a full-length front view.",
+      "6–11s Shift weight and turn side-on to show drape and proportions.",
+      "11–15s Walk toward the camera and return to the opening detail for a loop."
+    ],
+    "check": "Keep neckline, hem, accessories and mirror orientation stable. Avoid parcel reveals and fitness tests.",
+    "example": "Open on the trim of this lounge set, then show the front and side fit."
+  },
+  {
+    "slug": "taste-test",
+    "title": "Taste test",
+    "description": "Capture a first bite, a pause and a specific sensory reaction to food or drink.",
+    "duration": "12",
+    "beats": [
+      "0–2s Hold the pack beside the face with a playful question.",
+      "2–5s Open it and bring one piece close enough to show texture.",
+      "5–8s Take one bite. Leave a quiet beat for the crunch and reaction.",
+      "8–12s After swallowing, describe one supplied flavor note and show the pack again."
+    ],
+    "check": "No speech while chewing. Track the missing bite, wrapper and remaining pieces. Ask for flavor notes if unknown or keep the reaction nonverbal.",
+    "example": "Film a candy taste test. Pause after the crunch before reacting."
+  }
+]
