@@ -1,11 +1,36 @@
 # Marketing Playbooks
 
-Six independent UGC video skills for Codex and Claude Code. Start with a product photo. Add a creator photo to control casting or a reference video to guide timing, camera work and gestures.
+Choose from 75 UGC ad formats with **ugc-video-formats**, or use one of six dedicated playbooks for a specific shoot. The skills work with Codex and Claude Code. Start with a product photo or a short product description.
+
+## Choose a format
+
+Install just the library skill with Git, Node.js and npm. For Claude Code, replace `codex` with `claude-code`.
+
+```sh
+npx -y skills add gankun2024/marketing-playbooks -g --skill ugc-video-formats -a codex -y
+```
+
+Try “Pick five different UGC formats for my wireless earbuds. Give me a hook and timed shots for each.” Or ask “Adapt #002 to my product. Keep the timing and show me the prompt before generating.”
+
+The skill includes a searchable snapshot of 75 formats, four timed beats per example, and reusable shot directions. Planning works offline from that snapshot. The website hosts the optional video previews separately. Preview links and downloads depend on gallery availability. Installing the skill downloads no videos and requires no Cuty account.
+
+From the [library skill folder](skills/ugc-video-formats), try these commands with Node.js 18 or newer.
+
+```sh
+node scripts/library.mjs summary
+node scripts/library.mjs search --product "wireless earbuds" --cast no-face --limit 5
+node scripts/library.mjs show 002 --product "wireless earbuds"
+```
+
+For an optional refresh add `--latest`. This requests the catalog from Marketing Playbooks without sending product details or filters. When the site is unavailable, the bundled catalog still supports search and planning.
+
+## All seven skills
 
 [Open the free installation guide](https://marketing-playbooks.com/guide/)
 
 | Skill | What it makes |
 | --- | --- |
+| [ugc-video-formats](skills/ugc-video-formats/SKILL.md) | Pick, compare and adapt full ads with a timed shot list and a custom video prompt. |
 | [ugc-how-to-tutorial](skills/ugc-how-to-tutorial/SKILL.md) | Teach one technique by showing a common mistake and correcting it on camera. |
 | [ugc-product-review](skills/ugc-product-review/SKILL.md) | Give a hands-on verdict backed by two visible details. |
 | [ugc-problem-solution](skills/ugc-problem-solution/SKILL.md) | Open on an everyday frustration and demonstrate the fix in the same scene. |
@@ -13,7 +38,7 @@ Six independent UGC video skills for Codex and Claude Code. Start with a product
 | [ugc-fashion-try-on](skills/ugc-fashion-try-on/SKILL.md) | Model an outfit through fabric details, silhouette and natural movement. |
 | [ugc-taste-test](skills/ugc-taste-test/SKILL.md) | Capture a first bite, a pause and a specific sensory reaction to food or drink. |
 
-## Install
+## Install the full collection and production tools
 
 Use Node.js 24 with npm, Git and FFmpeg including ffprobe. Run these commands for Codex. For Claude Code replace `codex` with `claude-code`. The first command installs the full collection. To install just one skill, replace `'*'` with its name from the table. Skip dependencies already installed.
 
@@ -38,4 +63,6 @@ Use Seedream 5.5 at 1K when a new image is needed and HappyWan at 720p with nati
 
 ## Maintain
 
-Edit src/formats.json, src/model-policy.md and src/workflow.md, then run `node build.mjs` and commit the generated skills too. Each folder is standalone. Check discovery with `npx -y skills add . --list`. To update a previously installed skill, back up local customizations and repeat the install command.
+Maintain the library skill directly in `skills/ugc-video-formats/`. Its five files include a self-contained catalog snapshot under `references/catalog.json`. Refresh that snapshot from the gallery build when formats change. Keep stable IDs, the public site origin and the website backup in sync. The site hosts the MP4s separately.
+
+For the six dedicated playbooks, edit `src/formats.json`, `src/model-policy.md` and `src/workflow.md`, then run `node build.mjs` and commit the generated skills too. This build leaves the library skill untouched. Check discovery with `npx -y skills add . --list`. Back up local customizations before updating an installed skill.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UGC Video Formats"
+  short_description: "Find UGC ad formats and adapt shots to your product"
+  default_prompt: "Use $ugc-video-formats to choose five distinct ads for my product and adapt each into a timed shot list."
